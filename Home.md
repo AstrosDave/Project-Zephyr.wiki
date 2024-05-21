@@ -33,4 +33,4 @@ Internship Goals
 - Ensure efficient organization and easy retrieval of information.
 - Foster continuous improvement through regular reflection and feedback.
 
-## Feel free to explore the different sections of the wiki to stay updated on my progress and reach out if you have any questions or suggestions!
+Feel free to explore the different sections of the wiki to stay updated on my progress and reach out if you have any questions or suggestions!
