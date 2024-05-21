@@ -10,7 +10,7 @@ FREQUENTLY UPDATED PAGES
 ***
 OTHER USEFUL PAGES
 
-[Conceptual Resources](https://github.com/AstrosDave/David-Menezes-Archive/wiki/Conceptual-Resources)
+[Resources](https://github.com/AstrosDave/Project-Zephyr/wiki/Resources)
 
 [LCO Resources](https://github.com/AstrosDave/David-Menezes-Archive/wiki/LCO-Resources)
 
