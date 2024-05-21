@@ -47,6 +47,4 @@ For more detailed studies and in-depth technical analysis, refer to the followin
 
 3. Van Cutsem, T., & Vournas, C. (2008). Voltage Stability of Electric Power Systems. Springer.
 
-4. [Electric Power System - Wikipedia](https://en.wikipedia.org/wiki/Electric_power_system)
-
-These references provide comprehensive coverage of power system fundamentals, modeling techniques, and advanced coordination strategies in T&D.
+These references provide comprehensive coverage of power system fundamentals, modeling techniques, and advanced coordination strategies in T&D. For more general information the [Electric Power System Wikipedia](https://en.wikipedia.org/wiki/Electric_power_system) contains a multitude of additional references to each of the described headings above.
