@@ -38,7 +38,11 @@ The primary goal of a power system is to supply electricity reliably, efficientl
 For more detailed studies and in-depth technical analysis, refer to the following papers and resources:
 
 Kundur, P., Balu, N. J., & Lauby, M. G. (1994). Power System Stability and Control. McGraw-Hill.
+
 Milano, F. (2010). Power System Modelling and Scripting. Springer.
+
 Van Cutsem, T., & Vournas, C. (2008). Voltage Stability of Electric Power Systems. Springer.
+
 [Electric Power System - Wikipedia](https://en.wikipedia.org/wiki/Electric_power_system)
+
 These references provide comprehensive coverage of power system fundamentals, modeling techniques, and advanced coordination strategies in T&D.
