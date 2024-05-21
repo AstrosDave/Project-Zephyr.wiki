@@ -10,7 +10,6 @@ _The wiki is structured to ensure easy navigation and accessibility of informati
 - _Weekly Updates: Chronologically ordered updates._
 - _Resources: Links to relevant articles, tools, and research papers._
 - _Project Documentation: Detailed documentation of ongoing projects._
-- _Contact Information: Contact details of mentors, team members, and other relevant personnel._
 - _Internship Goals_
 
 ### The primary purpose of this wiki is to:
