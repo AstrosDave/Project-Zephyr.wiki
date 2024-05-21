@@ -8,7 +8,7 @@ _The wiki is structured to ensure easy navigation and accessibility of informati
 
 - _Home: Overview of the internship and main objectives._
 - _Weekly Updates: Chronologically ordered updates._
-- _Resources: Links to relevant articles, tools, and research papers._
+- _Resources: Links to cited/relevant articles, tools, and research papers._
 - _Project Overview: Detailed overview of any ongoing project(s)._
 - _Internship Goals_
 
