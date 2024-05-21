@@ -2,13 +2,8 @@
 
 ![](https://31.media.tumblr.com/tumblr_lzznxn7cTx1qmawdho1_500.gif)
 
-This page is dedicated to providing weekly updates and organizing all relevant information related to my internship (codenamed to Project Zephyr for ease of reference) at the Eversource Energy Center. Feel free to explore the different sections of the wiki to stay updated on my progress and reach out if you have any questions or suggestions!
+> This page is dedicated to providing weekly updates and organizing all relevant information related to my internship (codenamed to Project Zephyr for ease of reference) at the Eversource Energy Center. Feel free to explore the different sections of the wiki to stay updated on my progress and reach out if you have any questions or suggestions!
 
-> _The wiki is structured to ensure easy navigation and accessibility of information:_
-
-_[Home](https://github.com/AstrosDave/Project-Zephyr/wiki): Overview of the internship and main objectives._
-
-_[Weekly Updates](https://github.com/AstrosDave/Project-Zephyr/wiki/Weekly-Updates): Chronologically ordered updates._
 
 _[Resources](https://github.com/AstrosDave/Project-Zephyr/wiki/Resources): Links to cited/relevant articles, tools, and research papers._
 
