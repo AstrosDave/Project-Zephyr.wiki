@@ -28,7 +28,7 @@ This page is dedicated to providing weekly updates and organizing all relevant i
 
 ### By maintaining this wiki, I aim to:
 
-> Enhance my learning experience by systematically tracking progress.
-> Provide a transparent record of my internship journey.
-> Ensure efficient organization and easy retrieval of information.
-> Foster continuous improvement through regular reflection and feedback.
+- Enhance my learning experience by systematically tracking progress.
+- Provide a transparent record of my internship journey.
+- Ensure efficient organization and easy retrieval of information.
+- Foster continuous improvement through regular reflection and feedback.
