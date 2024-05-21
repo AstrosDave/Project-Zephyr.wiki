@@ -4,6 +4,15 @@
 
 This page is dedicated to providing weekly updates and organizing all relevant information related to my internship (codenamed to Project Zephyr for ease of reference) at the Eversource Energy Center. Feel free to explore the different sections of the wiki to stay updated on my progress and reach out if you have any questions or suggestions!
 
+### The wiki is structured to ensure easy navigation and accessibility of information:
+
+* Home: Overview of the internship and main objectives.
+* Weekly Updates: Chronologically ordered updates.
+* Resources: Links to relevant articles, tools, and research papers.
+* Project Documentation: Detailed documentation of ongoing projects.
+* Contact Information: Contact details of mentors, team members, and other relevant personnel.
+* Internship Goals
+
 ### The primary purpose of this wiki is to:
 
 - Keep track of weekly tasks and accomplishments.
@@ -17,15 +26,6 @@ This page is dedicated to providing weekly updates and organizing all relevant i
 - Challenges faced and solutions implemented.
 - Key learnings and skills acquired.
 - Plans for the upcoming week.
-
-### The wiki is structured to ensure easy navigation and accessibility of information:
-
-* Home: Overview of the internship and main objectives.
-* Weekly Updates: Chronologically ordered updates.
-* Resources: Links to relevant articles, tools, and research papers.
-* Project Documentation: Detailed documentation of ongoing projects.
-* Contact Information: Contact details of mentors, team members, and other relevant personnel.
-* Internship Goals
 
 ### By maintaining this wiki, I aim to:
 
