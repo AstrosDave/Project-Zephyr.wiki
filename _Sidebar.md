@@ -13,3 +13,5 @@ OTHER USEFUL PAGES
 [Resources](https://github.com/AstrosDave/Project-Zephyr/wiki/Resources)
 
 [Project Overview](https://github.com/AstrosDave/Project-Zephyr/wiki/Project-Overview)
+
+[Internship Goals](https://github.com/AstrosDave/Project-Zephyr/wiki/Internship-Goals)
