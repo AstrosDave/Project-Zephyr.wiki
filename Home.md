@@ -28,7 +28,7 @@ _The wiki is structured to ensure easy navigation and accessibility of informati
 
 ### By maintaining this wiki, I aim to:
 
-- Enhance my learning experience by systematically tracking progress.
-- Provide a transparent record of my internship journey.
-- Ensure efficient organization and easy retrieval of information.
-- Foster continuous improvement through regular reflection and feedback.
+> Enhance my learning experience by systematically tracking progress.
+> Provide a transparent record of my internship journey.
+> Ensure efficient organization and easy retrieval of information.
+> Foster continuous improvement through regular reflection and feedback.
