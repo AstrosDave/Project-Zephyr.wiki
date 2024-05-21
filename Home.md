@@ -3,7 +3,6 @@
 ![](https://31.media.tumblr.com/tumblr_lzznxn7cTx1qmawdho1_500.gif)
 
 This page is dedicated to providing weekly updates and organizing all relevant information related to my internship (codenamed to Project Zephyr for ease of reference) at the Eversource Energy Center. 
-> Feel free to explore the different sections of the wiki to stay updated on my progress and reach out if you have any questions or suggestions!
 
 ### The primary purpose of this wiki is to:
 
