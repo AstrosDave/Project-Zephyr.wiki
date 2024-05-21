@@ -1,4 +1,7 @@
 # Summary of Power Systems and T&D Coordination
+
+![A steam turbine used to provide electric power (as shown on the power system wikipedia!)](https://upload.wikimedia.org/wikipedia/commons/7/79/Dampfturbine_Montage01.jpg)
+
 ## Electric Power Systems
 **An electric power system is an interconnected network designed for the generation, transmission, and distribution of electricity. It consists of several major components:**
 - Generation: Power plants that convert various forms of energy (such as fossil fuels, nuclear, hydro, wind, and solar) into electrical energy.
