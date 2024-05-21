@@ -1,7 +1,7 @@
 [HOME](https://github.com/AstrosDave/Project-Zephyr/wiki)
 
 ***
-PLANNING PAGES
+FREQUENTLY UPDATED PAGES
 
 [Photometric BL Project Page](https://github.com/AstrosDave/David-Menezes-Archive/wiki/Testing-Photometric-BL-Lags)
 
