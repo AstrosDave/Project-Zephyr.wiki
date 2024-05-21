@@ -29,12 +29,12 @@ The primary goal of a power system is to supply electricity reliably, efficientl
 
 ## Research and Developments
 **Recent research in T&D coordination focuses on several innovative areas:**
+- Smart Grids: Integrating advanced communication and control technologies to create more resilient and efficient power systems.
+- Renewable Integration: Developing methods to integrate a higher share of renewable energy sources, which are variable and less predictable.
+- Energy Storage: Utilizing energy storage systems to balance supply and demand, and provide ancillary services like frequency regulation.
+- Microgrids: Small-scale grids that can operate independently or in conjunction with the main grid to enhance reliability and integrate local generation sources.
 
-Smart Grids: Integrating advanced communication and control technologies to create more resilient and efficient power systems.
-Renewable Integration: Developing methods to integrate a higher share of renewable energy sources, which are variable and less predictable.
-Energy Storage: Utilizing energy storage systems to balance supply and demand, and provide ancillary services like frequency regulation.
-Microgrids: Small-scale grids that can operate independently or in conjunction with the main grid to enhance reliability and integrate local generation sources.
-References
+## References
 For more detailed studies and in-depth technical analysis, refer to the following papers and resources:
 
 Kundur, P., Balu, N. J., & Lauby, M. G. (1994). Power System Stability and Control. McGraw-Hill.
