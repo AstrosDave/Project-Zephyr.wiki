@@ -10,7 +10,7 @@ This page is dedicated to providing weekly updates and organizing all relevant i
 - _[Weekly Updates](https://github.com/AstrosDave/Project-Zephyr/wiki/Weekly-Updates): Chronologically ordered updates._
 - _[Resources](https://github.com/AstrosDave/Project-Zephyr/wiki/Resources): Links to cited/relevant articles, tools, and research papers._
 - _[Project Overview](https://github.com/AstrosDave/Project-Zephyr/wiki/Project-Overview): Detailed overview of any ongoing project(s)._
-- _Internship Goals_
+- _[Internship Goals](https://github.com/AstrosDave/Project-Zephyr/wiki/Internship-Goals)_
 
 ### The primary purpose of this wiki is to:
 
