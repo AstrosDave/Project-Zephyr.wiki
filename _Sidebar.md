@@ -8,7 +8,7 @@ FREQUENTLY UPDATED PAGES
 [Literature Review](https://github.com/AstrosDave/Project-Zephyr/wiki/Literature-Review)
 
 ***
-RESOURCES
+OTHER USEFUL PAGES
 
 [Conceptual Resources](https://github.com/AstrosDave/David-Menezes-Archive/wiki/Conceptual-Resources)
 
