@@ -14,6 +14,8 @@ _[Resources](https://github.com/AstrosDave/Project-Zephyr/wiki/Resources): Links
 
 _[Project Overview](https://github.com/AstrosDave/Project-Zephyr/wiki/Project-Overview): Detailed overview of any ongoing project(s)._
 
+_[Literature Review](https://github.com/AstrosDave/Project-Zephyr/wiki/Literature-Review)_
+
 _[Internship Goals](https://github.com/AstrosDave/Project-Zephyr/wiki/Internship-Goals)_
 
 ### The primary purpose of this wiki is to:
