@@ -12,7 +12,7 @@ OTHER USEFUL PAGES
 
 [Resources](https://github.com/AstrosDave/Project-Zephyr/wiki/Resources)
 
-[LCO Resources](https://github.com/AstrosDave/David-Menezes-Archive/wiki/LCO-Resources)
+[Project Overview](https://github.com/AstrosDave/Project-Zephyr/wiki/Project-Overview)
 
 [Tutorials](https://github.com/AstrosDave/David-Menezes-Archive/wiki/Tutorials)
 
