@@ -13,7 +13,3 @@ OTHER USEFUL PAGES
 [Resources](https://github.com/AstrosDave/Project-Zephyr/wiki/Resources)
 
 [Project Overview](https://github.com/AstrosDave/Project-Zephyr/wiki/Project-Overview)
-
-[Tutorials](https://github.com/AstrosDave/David-Menezes-Archive/wiki/Tutorials)
-
-[BRIDGE](https://github.com/AstrosDave/David-Menezes-Archive/wiki/BRIDGE-Planning)
