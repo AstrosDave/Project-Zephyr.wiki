@@ -3,7 +3,7 @@
 ***
 FREQUENTLY UPDATED PAGES
 
-[Photometric BL Project Page](https://github.com/AstrosDave/David-Menezes-Archive/wiki/Testing-Photometric-BL-Lags)
+[Weekly Updates](https://github.com/AstrosDave/Project-Zephyr/wiki/Weekly-Updates)
 
 [2024 REU Planning](https://github.com/AstrosDave/David-Menezes-Archive/wiki/2024-REU-Planning)
 
