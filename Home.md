@@ -6,12 +6,12 @@ This page is dedicated to providing weekly updates and organizing all relevant i
 
 _The wiki is structured to ensure easy navigation and accessibility of information:_
 
-_Home: Overview of the internship and main objectives._
-_Weekly Updates: Chronologically ordered updates._
-_Resources: Links to relevant articles, tools, and research papers._
-_Project Documentation: Detailed documentation of ongoing projects._
-_Contact Information: Contact details of mentors, team members, and other relevant personnel._
-_Internship Goals_
+- _Home: Overview of the internship and main objectives._
+- _Weekly Updates: Chronologically ordered updates._
+- _Resources: Links to relevant articles, tools, and research papers._
+- _Project Documentation: Detailed documentation of ongoing projects._
+- _Contact Information: Contact details of mentors, team members, and other relevant personnel._
+- _Internship Goals_
 
 ### The primary purpose of this wiki is to:
 
