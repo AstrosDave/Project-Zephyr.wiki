@@ -1,6 +1,6 @@
 # Summary of Power Systems and T&D Coordination
 ## Electric Power Systems
-### An electric power system is an interconnected network designed for the generation, transmission, and distribution of electricity. It consists of several major components:
+**An electric power system is an interconnected network designed for the generation, transmission, and distribution of electricity. It consists of several major components:**
 - Generation: Power plants that convert various forms of energy (such as fossil fuels, nuclear, hydro, wind, and solar) into electrical energy.
 - Transmission: High-voltage lines that transport electricity over long distances from power plants to substations.
 - Distribution: Lower voltage lines that deliver electricity from substations to consumers.
@@ -8,7 +8,7 @@
 The primary goal of a power system is to supply electricity reliably, efficiently, and safely. This involves maintaining a balance between electricity supply and demand, ensuring power quality, and managing infrastructure efficiently.
 
 ## Transmission and Distribution (T&D) Coordination
-### T&D coordination involves optimizing the interaction between the transmission system and the distribution network to ensure efficient and reliable delivery of electricity. Key aspects include:
+**T&D coordination involves optimizing the interaction between the transmission system and the distribution network to ensure efficient and reliable delivery of electricity. Key aspects include:**
 - System Planning: Developing long-term plans for capacity expansion, considering future demand, integration of renewable energy sources, and regulatory requirements.
 - Operation: Day-to-day management of the grid to ensure reliability and stability, including real-time monitoring and control.
 - Protection: Ensuring that faults (like short circuits) are quickly isolated to prevent damage to equipment and maintain safety.
@@ -27,8 +27,8 @@ The primary goal of a power system is to supply electricity reliably, efficientl
 - Optimization Algorithms: Techniques like genetic algorithms, particle swarm optimization, and mixed-integer linear programming are used to solve complex optimization problems in power systems.
 - Machine Learning: Emerging techniques like machine learning are being applied for predictive maintenance, demand forecasting, and fault detection.
 
-Research and Developments
-Recent research in T&D coordination focuses on several innovative areas:
+## Research and Developments
+**Recent research in T&D coordination focuses on several innovative areas:**
 
 Smart Grids: Integrating advanced communication and control technologies to create more resilient and efficient power systems.
 Renewable Integration: Developing methods to integrate a higher share of renewable energy sources, which are variable and less predictable.
