@@ -4,15 +4,6 @@
 
 > This page is dedicated to providing weekly updates and organizing all relevant information related to my internship (codenamed to Project Zephyr for ease of reference) at the Eversource Energy Center. Feel free to explore the different sections of the wiki to stay updated on my progress and reach out if you have any questions or suggestions!
 
-
-_[Resources](https://github.com/AstrosDave/Project-Zephyr/wiki/Resources): Links to cited/relevant articles, tools, and research papers._
-
-_[Project Overview](https://github.com/AstrosDave/Project-Zephyr/wiki/Project-Overview): Detailed overview of any ongoing project(s)._
-
-_[Literature Review](https://github.com/AstrosDave/Project-Zephyr/wiki/Literature-Review): Description TBA_
-
-_[Internship Goals](https://github.com/AstrosDave/Project-Zephyr/wiki/Internship-Goals): Description TBA_
-
 ### The primary purpose of this wiki is to:
 
 - Keep track of weekly tasks and accomplishments.
